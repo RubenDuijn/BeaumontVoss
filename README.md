@@ -23,11 +23,11 @@ Starter static website for `Beaumont & Voss`.
 - `script.js` — mobile menu and simple UI interactions
 
 ## Contact Email Notes
-- Temporary email in live buttons: `RubenDuijn@gmail.com`
+- Temporary email in live buttons: `BeaumontVoss@gmail.com`
 - Reserved for later brand inbox: `hello@beaumontvoss.com`
 
 ## Contact Details (Internal)
-- Email: `RubenDuijn@gmail.com`
+- Email: `BeaumontVoss@gmail.com`
 - Phone: `+41 79 397 21 32`
 - Phone visibility policy: hidden from public website for now
 
