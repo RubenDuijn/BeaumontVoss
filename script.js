@@ -7,6 +7,7 @@ const langButtons = document.querySelectorAll('.lang-btn');
 
 const copy = {
   en: {
+    pageTitle: 'Beaumont & Voss | Boutique Real Estate Advisory',
     navAbout: 'About',
     navPortfolio: 'Portfolio',
     navServices: 'Services',
@@ -65,19 +66,23 @@ const copy = {
     showcaseIntro: 'Selected properties and opportunities across Spain and Europe for lifestyle-led and investment-minded buyers.',
     masiaTag: 'Historic Estate | Sant Feliu de Codines | Catalonia, Spain',
     masiaName: 'MASIA EL VILLAR',
+    masiaImageAlt: 'Masia El Villar, a historic estate in the Catalan countryside',
+    masiaHeadline: 'A Remarkable Historic Estate in the Catalan Countryside',
     masiaPrice: '€1,850,000',
-    masiaDescription1: 'A historic Catalan estate comprising a main residence, masovería and additional buildings, set within more than 33 hectares of countryside in the province of Barcelona.',
-    masiaDescription2: 'Approximately 33 additional hectares are potentially available by separate negotiation. An optional chapel may be considered separately, subject to confirmation of its commercial conditions.',
+    masiaDescription1: 'Set within the beautiful Catalan countryside, within reach of Barcelona, Masia El Villar is a distinctive historic estate combining traditional architecture, rural heritage and an exceptional natural setting.',
+    masiaDescription2: 'The estate extends across approximately 33 hectares of land, with an additional 33 hectares potentially available for purchase. An optional chapel adds another distinctive element to this remarkable property.',
+    masiaDescription3: 'With its architectural character, extensive grounds and historical identity, Masia El Villar represents a rare opportunity for those seeking an exceptional property in one of Spain’s most appealing regions.',
     masiaFeaturesTitle: 'Property specifications',
     masiaFeature1: '1,772 m² built area (agency-listed)',
     masiaFeature2: '332,468 m² land (approximately 33.25 hectares)',
     masiaFeature3: '7 bedrooms',
     masiaFeature4: '4 bathrooms',
     masiaFeature5: '1 garage · 1 swimming pool',
-    masiaFeature6: 'Independent historic estate; additional warehouse/building',
+    masiaFeature6: 'Independent estate: main residence, masovería and additional warehouse/building',
     masiaFeature7: 'Terrace · independent kitchen',
     masiaFeature8: 'Diesel heating and hot water · water service',
     masiaFeature9: 'Move-in ready according to the agency listing',
+    masiaPossibilities: 'Additional land is potentially available by separate negotiation. The optional chapel may be considered separately, subject to confirmation of its commercial conditions.',
     masiaAttribution: 'International Property Introduction by Beaumont & Voss.',
     masiaDiscover: 'Discover the Property',
     cityTag: 'Salamanca, Spain',
@@ -135,6 +140,7 @@ const copy = {
     footerTagline: 'Boutique Real Estate Advisory'
   },
   es: {
+    pageTitle: 'Masía El Villar | Beaumont & Voss',
     navAbout: 'Nosotros',
     navPortfolio: 'Cartera',
     navServices: 'Servicios',
@@ -192,20 +198,24 @@ const copy = {
     showcasePill: 'Propiedades seleccionadas',
     showcaseIntro: 'Propiedades y oportunidades seleccionadas en España y Europa para compradores orientados al estilo de vida y la inversión.',
     masiaTag: 'Finca histórica | Sant Feliu de Codines | Cataluña, España',
-    masiaName: 'MASIA EL VILLAR',
+    masiaName: 'MASÍA EL VILLAR',
+    masiaImageAlt: 'Masía El Villar, una finca histórica en la campiña catalana',
+    masiaHeadline: 'Una finca histórica excepcional en el campo catalán',
     masiaPrice: '€1.850.000',
-    masiaDescription1: 'Una finca histórica catalana que comprende una casa principal, masovería y edificaciones adicionales, situada en más de 33 hectáreas de terreno rural en la provincia de Barcelona.',
-    masiaDescription2: 'Aproximadamente 33 hectáreas adicionales podrían adquirirse mediante negociación separada. Una capilla opcional puede considerarse por separado, sujeta a la confirmación de sus condiciones comerciales.',
+    masiaDescription1: 'Enclavada en la hermosa campiña catalana, y a una distancia accesible de Barcelona, Masía El Villar es una finca histórica singular que combina arquitectura tradicional, patrimonio rural y un entorno natural excepcional.',
+    masiaDescription2: 'La finca se extiende por aproximadamente 33 hectáreas de terreno, con otras 33 hectáreas potencialmente disponibles para su compra. Una capilla opcional aporta otro elemento distintivo a esta propiedad excepcional.',
+    masiaDescription3: 'Con su carácter arquitectónico, amplios terrenos e identidad histórica, Masía El Villar representa una oportunidad poco común para quienes buscan una propiedad excepcional en una de las regiones más atractivas de España.',
     masiaFeaturesTitle: 'Características de la propiedad',
     masiaFeature1: '1.772 m² construidos (según la agencia)',
     masiaFeature2: '332.468 m² de terreno (aproximadamente 33,25 hectáreas)',
     masiaFeature3: '7 dormitorios',
     masiaFeature4: '4 baños',
     masiaFeature5: '1 garaje · 1 piscina',
-    masiaFeature6: 'Finca histórica independiente; nave o edificio adicional',
+    masiaFeature6: 'Finca independiente: casa principal, masovería y nave o edificio adicional',
     masiaFeature7: 'Terraza · cocina independiente',
     masiaFeature8: 'Calefacción y agua caliente de gasóleo · suministro de agua',
     masiaFeature9: 'Lista para entrar a vivir según el anuncio de la agencia',
+    masiaPossibilities: 'El terreno adicional podría adquirirse mediante negociación separada. La capilla opcional puede considerarse por separado, sujeta a la confirmación de sus condiciones comerciales.',
     masiaAttribution: 'Introducción internacional a la propiedad por Beaumont & Voss.',
     masiaDiscover: 'Descubrir la propiedad',
     cityTag: 'Salamanca, España',
@@ -269,11 +279,19 @@ const setLanguage = (language) => {
   const dictionary = copy[selected];
 
   document.documentElement.lang = selected;
+  document.title = dictionary.pageTitle;
 
   document.querySelectorAll('[data-i18n]').forEach((element) => {
     const key = element.dataset.i18n;
     if (dictionary[key]) {
       element.textContent = dictionary[key];
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+    const key = element.dataset.i18nAlt;
+    if (dictionary[key]) {
+      element.setAttribute('alt', dictionary[key]);
     }
   });
 

@@ -649,8 +649,16 @@ p {
   font-size: clamp(1.8rem, 3vw, 2.6rem);
 }
 
-.property-feature-price {
+.property-feature-headline {
   margin-bottom: 1.1rem;
+  color: var(--accent-dark);
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  line-height: 1.12;
+}
+
+.property-feature-price {
+  margin-top: 1.1rem;
   font-size: 1.05rem;
 }
 
@@ -680,6 +688,11 @@ p {
   margin: 0;
   padding-left: 1.1rem;
   color: var(--muted);
+}
+
+.property-feature-possibilities {
+  margin-top: 1rem;
+  font-size: 0.9rem;
 }
 
 .property-attribution {
