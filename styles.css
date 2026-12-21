@@ -635,6 +635,13 @@ p {
   aspect-ratio: 1.9 / 1;
   object-fit: cover;
   object-position: center 40%;
+  transition: transform 0.5s ease;
+}
+
+@media (hover: hover) {
+  .property-card-featured:hover .property-feature-image img {
+    transform: scale(1.02);
+  }
 }
 
 .property-feature-body {
