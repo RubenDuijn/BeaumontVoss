@@ -140,23 +140,24 @@
 
 .masia-editorial .masia-estate-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
   gap: clamp(2rem, 5vw, 5rem);
   align-items: start;
 }
 
-.masia-editorial .masia-estate-imagery {
-  display: grid;
-  gap: clamp(1.5rem, 3vw, 2.5rem);
-}
-
 .masia-editorial .masia-estate-support {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(0.8rem, 2vw, 1.5rem);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1rem, 2.5vw, 2rem);
   align-items: start;
-  width: 90%;
-  margin-left: auto;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.masia-editorial .masia-house-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.7rem, 1.8vw, 1.4rem);
+  align-items: start;
 }
 
 .masia-editorial .masia-figure {
@@ -180,7 +181,7 @@
 }
 
 .masia-editorial .masia-landscape-figure img {
-  aspect-ratio: 1.3 / 1;
+  aspect-ratio: 1.45 / 1;
 }
 
 .masia-editorial .masia-woodland-figure {
@@ -188,11 +189,12 @@
 }
 
 .masia-editorial .masia-woodland-figure img {
-  aspect-ratio: 1.25 / 1;
+  aspect-ratio: 1.08 / 1;
 }
 
-.masia-editorial .masia-estate-garden-figure img {
-  aspect-ratio: 1.15 / 1;
+.masia-editorial .masia-estate-garden-figure img,
+.masia-editorial .masia-estate-interior-figure img {
+  aspect-ratio: 1.28 / 1;
 }
 
 .masia-editorial .masia-land-measure {
@@ -234,7 +236,7 @@
 
 .masia-editorial .masia-architecture-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: clamp(1rem, 3vw, 2.5rem);
   align-items: start;
 }
@@ -249,6 +251,10 @@
 
 .masia-editorial .masia-architecture-small img {
   aspect-ratio: 1.25 / 1;
+}
+
+.masia-editorial .masia-bodega .masia-section-heading {
+  margin-bottom: 1rem;
 }
 
 .masia-editorial .masia-bodega-intro {
@@ -457,6 +463,10 @@
     grid-template-columns: 1fr;
   }
 
+  .masia-editorial .masia-estate-support {
+    grid-template-columns: 1fr;
+  }
+
   .masia-editorial .masia-estate-grid {
     gap: 2rem;
   }
@@ -504,17 +514,22 @@
 
   .masia-editorial .masia-estate-support {
     grid-template-columns: 1fr;
-    width: 100%;
+    gap: 1.8rem;
+  }
+
+  .masia-editorial .masia-house-pair {
+    grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
   .masia-editorial .masia-woodland-figure,
-  .masia-editorial .masia-estate-garden-figure {
-    width: 86%;
+  .masia-editorial .masia-estate-garden-figure,
+  .masia-editorial .masia-estate-interior-figure {
+    width: 88%;
   }
 
-  .masia-editorial .masia-estate-garden-figure {
-    margin-left: 0;
+  .masia-editorial .masia-estate-interior-figure {
+    margin-left: auto;
   }
 
   .masia-editorial .masia-architecture-layout {
@@ -531,7 +546,7 @@
   }
 
   .masia-editorial .masia-architecture-small {
-    width: 86%;
+    width: 94%;
     margin-left: auto;
   }
 
