@@ -138,8 +138,7 @@
   margin-top: 0.9rem;
 }
 
-.masia-editorial .masia-estate-grid,
-.masia-editorial .masia-grounds-grid {
+.masia-editorial .masia-estate-grid {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: clamp(2rem, 7vw, 7rem);
@@ -153,6 +152,15 @@
 .masia-editorial .masia-estate-imagery {
   display: grid;
   gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.masia-editorial .masia-estate-support {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(0.8rem, 2vw, 1.5rem);
+  align-items: start;
+  width: 82%;
+  margin-left: auto;
 }
 
 .masia-editorial .masia-figure {
@@ -186,6 +194,10 @@
 
 .masia-editorial .masia-woodland-figure img {
   aspect-ratio: 1.25 / 1;
+}
+
+.masia-editorial .masia-estate-garden-figure img {
+  aspect-ratio: 1.15 / 1;
 }
 
 .masia-editorial .masia-land-measure {
@@ -227,8 +239,8 @@
 
 .masia-editorial .masia-architecture-layout {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 1rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
   align-items: start;
 }
 
@@ -237,8 +249,7 @@
 }
 
 .masia-editorial .masia-architecture-small {
-  width: 75%;
-  margin-left: auto;
+  width: 100%;
 }
 
 .masia-editorial .masia-architecture-small img {
@@ -255,9 +266,11 @@
 
 .masia-editorial .masia-presses-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(1rem, 4vw, 3rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
   align-items: start;
+  max-width: 760px;
+  margin-left: auto;
 }
 
 .masia-editorial .masia-wine-press img,
@@ -296,10 +309,6 @@
 
 .masia-editorial .masia-residence-main {
   grid-row: span 2;
-}
-
-.masia-editorial .masia-grounds-feature img {
-  aspect-ratio: 1.15 / 1;
 }
 
 .masia-editorial .masia-information {
@@ -440,14 +449,12 @@
 
 @media (max-width: 920px) {
   .masia-editorial .masia-estate-grid,
-  .masia-editorial .masia-grounds-grid,
   .masia-editorial .masia-residences-heading,
   .masia-editorial .masia-information-layout {
     grid-template-columns: 1fr;
   }
 
-  .masia-editorial .masia-estate-grid,
-  .masia-editorial .masia-grounds-grid {
+  .masia-editorial .masia-estate-grid {
     gap: 2rem;
   }
 
@@ -492,14 +499,24 @@
     flex-basis: 100%;
   }
 
-  .masia-editorial .masia-architecture-layout {
-    grid-template-columns: 1fr 1fr;
-    gap: 0.7rem;
+  .masia-editorial .masia-estate-support {
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 1.5rem;
   }
 
-  .masia-editorial .masia-architecture-main {
-    grid-column: 1 / -1;
-    grid-row: auto;
+  .masia-editorial .masia-woodland-figure,
+  .masia-editorial .masia-estate-garden-figure {
+    width: 86%;
+  }
+
+  .masia-editorial .masia-estate-garden-figure {
+    margin-left: 0;
+  }
+
+  .masia-editorial .masia-architecture-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
   .masia-editorial .masia-architecture-main img {
@@ -511,11 +528,23 @@
   }
 
   .masia-editorial .masia-architecture-small {
-    width: 100%;
+    width: 86%;
+    margin-left: auto;
   }
 
   .masia-editorial .masia-presses-layout {
     grid-template-columns: 1fr;
+    max-width: none;
+    gap: 1.5rem;
+  }
+
+  .masia-editorial .masia-wine-press,
+  .masia-editorial .masia-olive-press {
+    width: 86%;
+  }
+
+  .masia-editorial .masia-olive-press {
+    margin-left: auto;
   }
 
   .masia-editorial .masia-residences-layout {
@@ -530,10 +559,6 @@
   .masia-editorial .masia-residence-support {
     width: 86%;
     margin: 0 0 0 auto;
-  }
-
-  .masia-editorial .masia-woodland-figure {
-    width: 86%;
   }
 
   .masia-editorial .masia-specifications div {
