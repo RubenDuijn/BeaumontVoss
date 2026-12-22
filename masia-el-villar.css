@@ -236,19 +236,17 @@
 
 .masia-editorial .masia-architecture-layout {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1rem, 3vw, 2.5rem);
   align-items: start;
 }
 
-.masia-editorial .masia-architecture-main img {
-  aspect-ratio: 1.23 / 1;
-}
-
+.masia-editorial .masia-architecture-main,
 .masia-editorial .masia-architecture-small {
   width: 100%;
 }
 
+.masia-editorial .masia-architecture-main img,
 .masia-editorial .masia-architecture-small img {
   aspect-ratio: 1.25 / 1;
 }
@@ -267,13 +265,14 @@
 
 .masia-editorial .masia-bodega-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1rem, 3vw, 2rem);
   align-items: start;
-  max-width: 760px;
+  max-width: 1160px;
   margin-left: auto;
 }
 
+.masia-editorial .masia-bodega-detail img,
 .masia-editorial .masia-wine-press img,
 .masia-editorial .masia-olive-press img {
   aspect-ratio: 1.35 / 1;
@@ -358,14 +357,6 @@
   font-weight: 600;
 }
 
-.masia-editorial .masia-specifications .masia-specification-feature dt {
-  grid-column: 1 / -1;
-}
-
-.masia-editorial .masia-specifications .masia-specification-feature dd {
-  display: none;
-}
-
 .masia-editorial .masia-price-panel {
   padding: clamp(1.3rem, 3vw, 2.2rem);
   border: 1px solid var(--line);
@@ -418,19 +409,35 @@
   max-width: 14ch;
 }
 
-.masia-editorial .masia-tour-inner > div > p:last-child {
+.masia-editorial .masia-tour-description {
   max-width: 62ch;
   color: rgba(247, 242, 235, 0.76);
 }
 
-.masia-editorial .masia-tour-placeholder {
-  padding: 0.8rem 1rem;
-  border: 1px solid rgba(247, 242, 235, 0.3);
-  color: rgba(247, 242, 235, 0.8);
+.masia-editorial .masia-tour-attribution {
+  margin: 0.6rem 0 0;
+  color: rgba(247, 242, 235, 0.58);
   font-size: 0.75rem;
-  letter-spacing: 0.06em;
-  text-align: center;
-  text-transform: uppercase;
+}
+
+.masia-editorial .masia-tour-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(247, 242, 235, 0.46);
+  color: #f7f2eb;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.masia-editorial .masia-tour-link:hover,
+.masia-editorial .masia-tour-link:focus-visible {
+  border-color: #d3b18d;
+  color: #d3b18d;
 }
 
 .masia-editorial .masia-enquiry {
@@ -461,6 +468,11 @@
   .masia-editorial .masia-residences-heading,
   .masia-editorial .masia-information-layout {
     grid-template-columns: 1fr;
+  }
+
+  .masia-editorial .masia-bodega-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
   }
 
   .masia-editorial .masia-estate-support {
@@ -537,19 +549,6 @@
     gap: 1.5rem;
   }
 
-  .masia-editorial .masia-architecture-main img {
-    aspect-ratio: 1.25 / 1;
-  }
-
-  .masia-editorial .masia-architecture-small img {
-    aspect-ratio: 0.92 / 1;
-  }
-
-  .masia-editorial .masia-architecture-small {
-    width: 94%;
-    margin-left: auto;
-  }
-
   .masia-editorial .masia-bodega-gallery {
     grid-template-columns: 1fr;
     max-width: none;
@@ -557,7 +556,8 @@
   }
 
   .masia-editorial .masia-bodega-gallery .masia-wine-press,
-  .masia-editorial .masia-bodega-gallery .masia-olive-press {
+  .masia-editorial .masia-bodega-gallery .masia-olive-press,
+  .masia-editorial .masia-bodega-gallery .masia-bodega-detail {
     width: 86%;
   }
 
@@ -589,7 +589,7 @@
     grid-template-columns: 1fr;
   }
 
-  .masia-editorial .masia-tour-placeholder {
+  .masia-editorial .masia-tour-link {
     justify-self: start;
   }
 
