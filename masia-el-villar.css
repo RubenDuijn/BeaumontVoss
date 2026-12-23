@@ -147,7 +147,7 @@
 
 .masia-editorial .masia-estate-support {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
   gap: clamp(1rem, 2.5vw, 2rem);
   align-items: start;
   margin-top: clamp(2.5rem, 5vw, 4rem);
@@ -248,7 +248,7 @@
 
 .masia-editorial .masia-architecture-main img,
 .masia-editorial .masia-architecture-small img {
-  aspect-ratio: 1.25 / 1;
+  aspect-ratio: 1 / 1;
 }
 
 .masia-editorial .masia-bodega .masia-section-heading {
@@ -268,7 +268,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1rem, 3vw, 2rem);
   align-items: start;
-  max-width: 760px;
+  max-width: 900px;
   margin-left: auto;
 }
 
